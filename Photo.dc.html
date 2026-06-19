@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<div style="position:relative;width:100%;height:100%;overflow:hidden;background:#1c160e;">
+  <div style="position:absolute;inset:0;{{ toneBg }}"></div>
+  <div style="position:absolute;inset:0;background-image:url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E&quot;);background-size:160px;mix-blend-mode:overlay;opacity:0.14;pointer-events:none;"></div>
+  <div style="position:absolute;inset:0;box-shadow:inset 0 0 0 1px rgba(243,239,231,0.06);pointer-events:none;"></div>
+  <sc-if value="{{ caption }}" hint-placeholder-val="caption">
+    <div style="position:absolute;left:18px;bottom:16px;display:flex;align-items:center;gap:9px;pointer-events:none;">
+      <span style="width:5px;height:5px;border:1px solid {{ dotColor }};border-radius:50%;display:block;"></span>
+      <span style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:0.14em;text-transform:uppercase;color:{{ capColor }};">{{ caption }}</span>
+    </div>
+  </sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:520,&quot;height&quot;:360},&quot;tone&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;interior&quot;,&quot;sea&quot;,&quot;exterior&quot;,&quot;garden&quot;,&quot;bath&quot;,&quot;product&quot;],&quot;default&quot;:&quot;interior&quot;,&quot;tsType&quot;:&quot;string&quot;},&quot;caption&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;&quot;,&quot;tsType&quot;:&quot;string&quot;}}">
+class Component extends DCLogic {
+  renderVals() {
+    const tone = this.props.tone || 'interior';
+    const tones = {
+      interior: 'background:radial-gradient(115% 95% at 73% 16%, rgba(220,182,130,0.46), rgba(0,0,0,0) 54%), linear-gradient(158deg, #2e2417 0%, #1a1409 58%, #0d0a05 100%);',
+      sea:      'background:radial-gradient(110% 85% at 28% 20%, rgba(182,196,202,0.42), rgba(0,0,0,0) 56%), linear-gradient(162deg, #3b454b 0%, #242c30 55%, #12171a 100%);',
+      exterior: 'background:radial-gradient(120% 95% at 62% 22%, rgba(196,176,128,0.40), rgba(0,0,0,0) 58%), linear-gradient(158deg, #3a3322 0%, #221d12 60%, #110d07 100%);',
+      garden:   'background:radial-gradient(115% 90% at 40% 20%, rgba(168,176,128,0.40), rgba(0,0,0,0) 56%), linear-gradient(160deg, #353a26 0%, #232818 58%, #12140b 100%);',
+      bath:     'background:radial-gradient(110% 90% at 55% 18%, rgba(206,214,212,0.46), rgba(0,0,0,0) 56%), linear-gradient(160deg, #36312a 0%, #221f1a 58%, #12100c 100%);',
+      product:  'background:radial-gradient(95% 95% at 50% 32%, rgba(244,236,224,0.95), rgba(214,198,176,0.45) 55%), linear-gradient(160deg, #ece4d6 0%, #d8cab4 70%, #c6b69c 100%);',
+    };
+    const light = tone === 'product';
+    return {
+      toneBg: tones[tone] || tones.interior,
+      caption: this.props.caption || '',
+      capColor: light ? 'rgba(40,33,22,0.62)' : 'rgba(243,239,231,0.66)',
+      dotColor: light ? 'rgba(40,33,22,0.5)' : 'rgba(243,239,231,0.5)',
+    };
+  }
+}
+</script>
+</body>
+</html>

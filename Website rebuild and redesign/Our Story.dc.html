@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:'MomoTrust Sans';src:url('assets/fonts/MomoTrustSans-ExtraLight.ttf') format('truetype');font-weight:200;font-style:normal;font-display:swap;}
+@font-face{font-family:'MomoTrust Sans';src:url('assets/fonts/MomoTrustSans-Light.ttf') format('truetype');font-weight:300;font-style:normal;font-display:swap;}
+@font-face{font-family:'MomoTrust Sans';src:url('assets/fonts/MomoTrustSans-Regular.ttf') format('truetype');font-weight:400;font-style:normal;font-display:swap;}
+@font-face{font-family:'MomoTrust Sans';src:url('assets/fonts/MomoTrustSans-Medium.ttf') format('truetype');font-weight:500;font-style:normal;font-display:swap;}
+@font-face{font-family:'MomoTrust Sans';src:url('assets/fonts/MomoTrustSans-SemiBold.ttf') format('truetype');font-weight:600;font-style:normal;font-display:swap;}
+@font-face{font-family:'MomoTrust Sans';src:url('assets/fonts/MomoTrustSans-Bold.ttf') format('truetype');font-weight:700;font-style:normal;font-display:swap;}
+@font-face{font-family:'MomoTrust Sans';src:url('assets/fonts/MomoTrustSans-ExtraBold.ttf') format('truetype');font-weight:800;font-style:normal;font-display:swap;}
+</style>
+<style>
+  html { scroll-behavior:smooth; -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility; }
+  body { margin:0; background:#14110D; }
+  ::selection { background:#BB6240; color:#F3EFE7; }
+</style>
+</helmet>
+
+<div style="background:#14110D;color:#F3EFE7;font-family:'MomoTrust Sans',sans-serif;overflow-x:hidden;">
+
+<dc-import name="Nav" active="story" hint-size="100%,78px"></dc-import>
+
+<!-- ░░░ HERO ░░░ -->
+<section style="padding:clamp(150px,18vh,220px) clamp(20px,5vw,72px) clamp(56px,7vw,96px);max-width:1320px;margin:0 auto;">
+  <p data-reveal style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:0.24em;text-transform:uppercase;color:#BB6240;margin:0 0 28px;display:flex;align-items:center;gap:12px;">
+    <span style="width:7px;height:7px;background:#BB6240;transform:rotate(45deg);display:block;"></span>
+    Our story
+  </p>
+  <h1 data-reveal style="font-weight:300;font-size:clamp(40px,6.6vw,96px);line-height:1;letter-spacing:-0.025em;margin:0;max-width:18ch;text-wrap:balance;">We were tired of houses that almost got it right.</h1>
+</section>
+
+<!-- ░░░ BIG IMAGE ░░░ -->
+<section style="padding:0 clamp(20px,5vw,72px);max-width:1320px;margin:0 auto clamp(72px,9vw,128px);">
+  <div data-reveal style="position:relative;aspect-ratio:21/9;width:100%;">
+    <dc-import name="Photo" tone="interior" caption="The Weekend House Brighton" hint-size="100%,100%" style="position:absolute;inset:0;"></dc-import>
+  </div>
+</section>
+
+<!-- ░░░ THE STORY ░░░ -->
+<section style="background:#F3EFE7;color:#14110D;padding:clamp(72px,10vw,140px) clamp(20px,5vw,72px);">
+  <div style="max-width:760px;margin:0 auto;">
+    <p data-reveal style="font-weight:300;font-size:clamp(20px,2.4vw,28px);line-height:1.5;letter-spacing:-0.01em;color:#14110D;margin:0 0 40px;">You know the feeling. The photos were lovely. The location was right. And then you arrive, and the lightbulbs are the wrong white, the sofa's the wrong shape, and there's a child's highchair folded in the corner.</p>
+    <p data-reveal style="font-weight:300;font-size:17px;line-height:1.75;color:#3f382f;margin:0 0 22px;">The Weekend House started as a correction. One house, in Brighton, two streets from the sea — bought to be exactly the place we kept failing to book ourselves. Everything chosen on purpose. Aged brass, because it ages well. 2700K bulbs, because the light should be kind at the end of a long week. Adults only, because the quiet is the whole point.</p>
+    <p data-reveal style="font-weight:300;font-size:17px;line-height:1.75;color:#3f382f;margin:0 0 22px;">We didn't want a portfolio. We wanted a standard. So every house that joins the collection — and there will be more — is held to the same one, regardless of where it is or how much it cost. The guest in Brighton should feel exactly the care of the guest in the Cotswolds, or Mallorca, or wherever we go next.</p>
+    <p data-reveal style="font-weight:300;font-size:17px;line-height:1.75;color:#3f382f;margin:0;">It takes longer this way. We acquire slowly, design slowly, and refuse to grow for the sake of it. That's not a limitation. It's the product.</p>
+  </div>
+</section>
+
+<!-- ░░░ PRINCIPLES ░░░ -->
+<section style="background:#14110D;color:#F3EFE7;padding:clamp(72px,10vw,140px) clamp(20px,5vw,72px);">
+  <div style="max-width:1320px;margin:0 auto;">
+    <div data-reveal style="max-width:620px;margin-bottom:clamp(48px,6vw,80px);">
+      <p style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.24em;text-transform:uppercase;color:#BB6240;margin:0 0 22px;">What we believe</p>
+      <h2 style="font-weight:300;font-size:clamp(30px,4.4vw,54px);line-height:1.04;letter-spacing:-0.02em;margin:0;">Four things we won't compromise on.</h2>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1px;background:rgba(243,239,231,0.12);border:1px solid rgba(243,239,231,0.12);">
+      <div style="background:#14110D;padding:36px 32px;">
+        <p style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:0.14em;color:#BB6240;margin:0 0 20px;">01</p>
+        <h3 style="font-weight:400;font-size:21px;letter-spacing:-0.01em;margin:0 0 12px;">Consistency over scale</h3>
+        <p style="font-weight:300;font-size:15px;line-height:1.6;color:rgba(243,239,231,0.66);margin:0;">One standard, every house. We'd rather have three perfect than thirty acceptable.</p>
+      </div>
+      <div style="background:#14110D;padding:36px 32px;">
+        <p style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:0.14em;color:#BB6240;margin:0 0 20px;">02</p>
+        <h3 style="font-weight:400;font-size:21px;letter-spacing:-0.01em;margin:0 0 12px;">Owned, not listed</h3>
+        <p style="font-weight:300;font-size:15px;line-height:1.6;color:rgba(243,239,231,0.66);margin:0;">We buy and run every house ourselves. No franchise, no aggregation, no surprises.</p>
+      </div>
+      <div style="background:#14110D;padding:36px 32px;">
+        <p style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:0.14em;color:#BB6240;margin:0 0 20px;">03</p>
+        <h3 style="font-weight:400;font-size:21px;letter-spacing:-0.01em;margin:0 0 12px;">Direct, always</h3>
+        <p style="font-weight:300;font-size:15px;line-height:1.6;color:rgba(243,239,231,0.66);margin:0;">You book with the house, not a platform. No fees between us and you.</p>
+      </div>
+      <div style="background:#14110D;padding:36px 32px;">
+        <p style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:0.14em;color:#BB6240;margin:0 0 20px;">04</p>
+        <h3 style="font-weight:400;font-size:21px;letter-spacing:-0.01em;margin:0 0 12px;">The quiet is the point</h3>
+        <p style="font-weight:300;font-size:15px;line-height:1.6;color:rgba(243,239,231,0.66);margin:0;">Adults only, by decision. A weekend that stays unhurried from first evening to last.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ░░░ CTA ░░░ -->
+<section style="background:#F3EFE7;color:#14110D;padding:clamp(72px,10vw,140px) clamp(20px,5vw,72px);text-align:center;">
+  <h2 data-reveal style="font-weight:300;font-size:clamp(32px,5vw,68px);line-height:1.02;letter-spacing:-0.025em;margin:0 0 36px;max-width:18ch;margin-left:auto;margin-right:auto;">Come and feel the difference for a weekend.</h2>
+  <div data-reveal style="display:flex;flex-wrap:wrap;gap:14px 20px;justify-content:center;">
+    <a href="Brighton.dc.html" style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:0.16em;text-transform:uppercase;color:#F3EFE7;background:#14110D;padding:17px 32px;text-decoration:none;transition:background .3s;" style-hover="background:#BB6240;">See the Brighton house</a>
+    <a href="The%20Shop.dc.html" style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:0.16em;text-transform:uppercase;color:#14110D;border:1px solid rgba(20,17,13,0.3);padding:17px 32px;text-decoration:none;transition:background .3s,color .3s;" style-hover="background:#14110D;color:#F3EFE7;">Shop the range</a>
+  </div>
+</section>
+
+<dc-import name="Footer" hint-size="100%,480px"></dc-import>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:1320,&quot;height&quot;:900}}">
+class Component extends DCLogic {
+  componentDidMount() {
+    const els = Array.from(document.querySelectorAll('[data-reveal]'));
+    const reveal = (el) => { el.style.opacity = '1'; el.style.transform = 'none'; };
+    if (!('IntersectionObserver' in window)) { els.forEach(reveal); return; }
+    const io = new IntersectionObserver((ents) => {
+      ents.forEach(e => { if (e.isIntersecting) { reveal(e.target); io.unobserve(e.target); } });
+    }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+    const vh = window.innerHeight;
+    els.forEach(el => {
+      el.style.transition = 'opacity 1s cubic-bezier(.22,.61,.36,1), transform 1s cubic-bezier(.22,.61,.36,1)';
+      if (el.getBoundingClientRect().top < vh * 0.92) {
+        reveal(el);
+      } else {
+        el.style.opacity = '0';
+        el.style.transform = 'translateY(18px)';
+        io.observe(el);
+      }
+    });
+  }
+}
+</script>
+</body>
+</html>
