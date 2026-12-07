@@ -17,10 +17,11 @@
    • To remove one: delete its { ... } block (mind the commas).
    • To retire a whole category: leave its list empty [].
 
-   Last refreshed: June 2026.  Suggested cadence: review monthly.
+   There are two lists below: BRIGHTON and WEYMOUTH (The Old Post Office).
+   Last refreshed: Brighton June 2026, Weymouth December 2026.  Suggested cadence: review monthly.
    ========================================================================== */
 
-export const GUIDE = {
+const BRIGHTON = {
   intro:
     "The house keeps a little black book of places worth a guest's weekend — " +
     "checked, current, and walkable or a short hop from the door in central Brighton.",
@@ -86,9 +87,75 @@ export const GUIDE = {
   ]
 };
 
+
+const WEYMOUTH = {
+  intro:
+    "The Old Post Office keeps a little black book of places worth a guest's weekend: " +
+    "most of them a short walk down the Chapelhay steps to the harbour, a few worth a short drive.",
+
+  categories: [
+    {
+      id: "eat",
+      label: "Where to eat",
+      places: [
+        { name: "Catch at the Old Fish Market", area: "Custom House Quay, the harbour", why: "Sustainable seafood from chef Mike Naidoo, served above the old fish market with the day boats landing below.", booking: "Book direct on their website, well ahead for a weekend dinner." },
+        { name: "Crab House Café", area: "Ferrymans Way, on the Fleet towards Portland", why: "Oysters from their own beds and the day's catch, in a relaxed shack on the edge of the Fleet lagoon.", booking: "Book ahead; a short drive or taxi from the house." },
+        { name: "Les Enfants Terribles", area: "Weymouth town", why: "A French bistro for a long, unhurried dinner when you want something other than fish.", booking: "Book ahead for weekend evenings." },
+        { name: "Billy Winters Bar & Diner", area: "Ferry Bridge Boatyard, Wyke Regis", why: "Easy waterside food by Chesil and the Fleet; good on the way back from Portland.", booking: "Check their opening times; walk-ins often fine for lunch." },
+        { name: "Rice and Sail", area: "The harbour", why: "Vietnamese and Thai cooking on the waterfront, for a lighter night off the fish and chips.", booking: "Book ahead at weekends." }
+      ]
+    },
+    {
+      id: "drink",
+      label: "Pubs & bars",
+      places: [
+        { name: "The Ship Inn", area: "Custom House Quay, the harbour", why: "The harbour pub: a proper bar downstairs and views over the moorings upstairs.", booking: "Walk in for a drink; book if you want to eat." },
+        { name: "The Nothe Tavern", area: "Barrack Road, by Nothe Gardens", why: "A local's pub tucked by the gardens, with a terrace looking over the harbour; a short walk from the house.", booking: "Walk-in." },
+        { name: "The Red Lion", area: "Hope Square, across the harbour", why: "A characterful old pub on Hope Square, good for an early pint before dinner on the quay.", booking: "Walk-in." },
+        { name: "The Nook Cocktail Club", area: "The Esplanade, seafront", why: "Considered cocktails on the Georgian seafront, the place for a nightcap.", booking: "Walk-in; book a table on busy weekend nights." }
+      ]
+    },
+    {
+      id: "coffee",
+      label: "Coffee & breakfast",
+      places: [
+        { name: "Custom House Café", area: "The harbour", why: "Breakfast with a harbour view, and dogs are welcome.", booking: "Walk-in. Go early at weekends." },
+        { name: "Top Cat Café", area: "The seafront", why: "Good coffee and cake after a beach walk, with a dog-friendly welcome.", booking: "Walk-in." },
+        { name: "Suttons Coffee Shop", area: "Town centre", why: "Family-run and properly local; opens early for a full breakfast.", booking: "Walk-in; gets busy quickly." }
+      ]
+    },
+    {
+      id: "outdoors",
+      label: "Walks & the coast",
+      places: [
+        { name: "Nothe Fort and Nothe Gardens", area: "The headland, ten minutes from the house", why: "A Victorian sea fort with views to Portland; the wooded gardens around it are free.", booking: "Gardens free. Check the fort's own site for opening days, especially in winter." },
+        { name: "The Rodwell Trail to Sandsfoot Castle", area: "Starts near the harbour", why: "A level old railway line to a ruined Tudor castle above the water. The best free walk in town, and good for a dog.", booking: "No booking." },
+        { name: "Portland Bill", area: "Isle of Portland, about 20 minutes' drive", why: "Lighthouse, limestone ledges and big sea. An hour here changes the weekend.", booking: "No booking; pay-and-display parking." },
+        { name: "Chesil Beach and the Fleet", area: "Towards Portland", why: "Eighteen miles of shingle and a quiet lagoon behind it; walk the edge of the Fleet.", booking: "No booking." },
+        { name: "Durdle Door and Lulworth Cove", area: "About 25 minutes' drive east", why: "The famous arch, best early or at golden hour, walked over from Lulworth.", booking: "Go early to beat the car parks; check dog rules on the beaches." },
+        { name: "RSPB Radipole Lake", area: "Town centre, by the station", why: "A quiet reedbed reserve in the middle of town, good for an hour's slow walk.", booking: "Free; check the RSPB site for path and visitor centre times." }
+      ]
+    },
+    {
+      id: "culture",
+      label: "Culture & evenings",
+      places: [
+        { name: "Weymouth Pavilion", area: "End of the Esplanade, by the ferry terminal", why: "The town's theatre for comedy, music and touring shows.", booking: "See what's on and book on the theatre's own site." },
+        { name: "A coastal boat trip", area: "From the harbour", why: "The Jurassic Coast is best seen from the water, and most trips take a dog.", booking: "Book with the operators on the quay; trips depend on season and weather." }
+      ]
+    }
+  ]
+};
+
+const GUIDES = { brighton: BRIGHTON, weymouth: WEYMOUTH };
+
+// Kept for anything that still reads the old single guide.
+export const GUIDE = BRIGHTON;
+
 /* Renders the guide into plain text the concierge reads as its instruction.
    You should not need to touch this. */
-export function guideText() {
+export function guideText(house) {
+  const GUIDE = GUIDES[house] || BRIGHTON;
   const lines = [];
   lines.push("THE HOUSE LITTLE BLACK BOOK — current picks. Recommend these specific places by name, and say in a line why each is worth it.");
   lines.push("");
