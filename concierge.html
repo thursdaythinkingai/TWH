@@ -11,20 +11,164 @@
 <meta property="og:title" content="The Concierge | Plan your weekend in Brighton or Weymouth">
 <meta property="og:description" content="Answer a few questions and get a weekend itinerary for Brighton or Weymouth from The Weekend House, sent to you on WhatsApp.">
 <meta property="og:url" content="https://theweekendhouse.co.uk/concierge">
+<meta property="og:image" content="https://theweekendhouse.co.uk/assets/og/the-weekend-house.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
 <script src="./support.js"></script>
+
+<!--prerender-->
+<style data-static>x-dc{display:none!important}#dc-prerender{min-height:100%}</style>
+<style>
+    .sc-placeholder{background:rgba(255,255,255,.3);border:1px solid rgba(0,0,0,.5);
+      border-radius:2px;box-sizing:border-box;overflow:hidden}
+    @keyframes sc-shine{0%{background-position:100% 50%}100%{background-position:0% 50%}}
+    html.sc-dc-streaming .sc-placeholder,
+    html.sc-dc-streaming .sc-interp.sc-missing{position:relative;
+      background:color-mix(in srgb,currentColor 5%,transparent);
+      border-color:transparent}
+    html.sc-dc-streaming .sc-placeholder::before,
+    html.sc-dc-streaming .sc-interp.sc-missing::before{content:'';
+      position:absolute;inset:0;pointer-events:none;
+      background:linear-gradient(90deg,rgba(217,119,87,0) 25%,rgba(247,225,211,.95) 37%,rgba(217,119,87,0) 63%);
+      background-size:400% 100%;animation:sc-shine 1.4s ease infinite}
+    html.sc-dc-streaming .sc-placeholder:nth-child(n+9 of .sc-placeholder)::before,
+    html.sc-dc-streaming .sc-interp.sc-missing:nth-child(n+9 of .sc-interp.sc-missing)::before{animation:none;
+      background:color-mix(in srgb,currentColor 8%,transparent)}
+    .sc-placeholder-error{padding:4px 8px;font:11px/1.4 ui-monospace,monospace;
+      color:rgba(0,0,0,.7);word-break:break-word}
+    .sc-interp.sc-missing{display:inline-block;width:2em;height:1em;overflow:hidden;
+      vertical-align:text-bottom;background:rgba(255,255,255,.3);border:1px solid rgba(0,0,0,.5);
+      border-radius:2px;box-sizing:border-box;color:transparent;
+      user-select:none}
+    .sc-interp.sc-unresolved{font-family:ui-monospace,monospace;font-size:.85em;
+      color:rgba(0,0,0,.5);background:rgba(0,0,0,.05);border-radius:3px;
+      padding:0 3px}
+    .sc-host.sc-has-error{position:relative}
+    .sc-logic-error{position:absolute;top:8px;left:8px;z-index:2147483647;max-width:60ch;
+      padding:6px 10px;background:#b00020;color:#fff;font:12px/1.4 ui-monospace,monospace;
+      border-radius:4px;white-space:pre-wrap;pointer-events:none}
+    /* Mirrors PRINT_BASELINE_CSS in apps/web deck-stage-export.ts — keep both
+       in sync until dc-runtime regains a build step. */
+    @media print {
+      @page { margin: 0.5cm; }
+      section, article, figure, table { break-inside: avoid; }
+      *, *::before, *::after {
+        print-color-adjust: exact; -webkit-print-color-adjust: exact;
+        backdrop-filter: none !important; -webkit-backdrop-filter: none !important;
+        animation-delay: -99s !important; animation-duration: .001s !important;
+        animation-iteration-count: 1 !important; animation-fill-mode: both !important;
+        animation-play-state: running !important; transition-duration: 0s !important;
+      }
+    }
+  </style>
+<style>x-dc{display:none!important}</style>
+<style></style>
+<link rel="preconnect" href="https://fonts.googleapis.com" data-dc-tpl="1">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="" data-dc-tpl="2">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet" data-dc-tpl="3">
+<style data-dc-tpl="4">
+@font-face{font-family:'MomoTrust Sans';src:url('assets/fonts/woff2/MomoTrustSans-ExtraLight.woff2') format('woff2'), url('assets/fonts/MomoTrustSans-ExtraLight.ttf') format('truetype');font-weight:200;font-style:normal;font-display:swap;}
+@font-face{font-family:'MomoTrust Sans';src:url('assets/fonts/woff2/MomoTrustSans-Light.woff2') format('woff2'), url('assets/fonts/MomoTrustSans-Light.ttf') format('truetype');font-weight:300;font-style:normal;font-display:swap;}
+@font-face{font-family:'MomoTrust Sans';src:url('assets/fonts/woff2/MomoTrustSans-Regular.woff2') format('woff2'), url('assets/fonts/MomoTrustSans-Regular.ttf') format('truetype');font-weight:400;font-style:normal;font-display:swap;}
+@font-face{font-family:'MomoTrust Sans';src:url('assets/fonts/woff2/MomoTrustSans-Medium.woff2') format('woff2'), url('assets/fonts/MomoTrustSans-Medium.ttf') format('truetype');font-weight:500;font-style:normal;font-display:swap;}
+@font-face{font-family:'MomoTrust Sans';src:url('assets/fonts/woff2/MomoTrustSans-SemiBold.woff2') format('woff2'), url('assets/fonts/MomoTrustSans-SemiBold.ttf') format('truetype');font-weight:600;font-style:normal;font-display:swap;}
+  html,body { margin:0; background:#14110D; height:100%; -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility; }
+  ::selection { background:#BB6240; color:#F3EFE7; }
+  *{ box-sizing:border-box; }
+  @keyframes cdot { 0%,60%,100%{opacity:.25;transform:translateY(0);} 30%{opacity:1;transform:translateY(-3px);} }
+</style>
+
+<!--/prerender-->
 </head>
 <body>
+<!--prerender-->
+<div id="dc-prerender"><div class="sc-host" data-sc-name="concierge"><div data-dc-tpl="5" style="background: rgb(20, 17, 13); color: rgb(243, 239, 231); font-family: &quot;MomoTrust Sans&quot;, system-ui, sans-serif; height: 100vh; display: flex; flex-direction: column;">
+
+  
+  <header data-dc-tpl="6" style="flex-shrink: 0; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 16px clamp(18px, 4vw, 40px); border-bottom: 1px solid rgba(243, 239, 231, 0.1);">
+    <a data-dc-tpl="7" href="./" aria-label="The Weekend House — home" style="display: flex; align-items: center; text-decoration: none; flex-shrink: 0;">
+      <img data-dc-tpl="8" src="assets/logo-white-text.svg" alt="The Weekend House" style="height: 32px; width: auto; display: block;">
+    </a>
+    <a data-dc-tpl="9" href="shop" class="scp0" style="font-family: &quot;IBM Plex Mono&quot;, monospace; font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: rgba(243, 239, 231, 0.6); text-decoration: none; white-space: nowrap; transition: color 0.25s;">The Shop →</a>
+  </header>
+
+  
+  <main data-dc-tpl="10" style="flex: 1 1 0%; display: flex; flex-direction: column; width: 100%; max-width: 760px; margin: 0px auto; padding: 0px clamp(18px, 4vw, 32px); min-height: 0px;">
+
+    
+    
+      <div data-dc-tpl="12" style="flex: 1 1 0%; display: flex; flex-direction: column; min-height: 0px; padding: clamp(26px, 5vh, 58px) 0px 22px; gap: clamp(18px, 3.4vh, 30px);">
+        <div data-dc-tpl="13" style="flex-shrink: 0; display: flex; align-items: center; gap: 14px;">
+          <span data-dc-tpl="14" style="font-family: &quot;IBM Plex Mono&quot;, monospace; font-size: 11px; letter-spacing: 0.18em; color: rgb(187, 98, 64);"><span class="sc-interp">01</span> / <span class="sc-interp">06</span></span>
+          <span data-dc-tpl="15" style="width: 18px; height: 1px; background: rgba(243, 239, 231, 0.2); display: block;"></span>
+          <span data-dc-tpl="16" style="font-family: &quot;IBM Plex Mono&quot;, monospace; font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; color: rgba(243, 239, 231, 0.5);"><span class="sc-interp">The house</span></span>
+        </div>
+
+        <h1 data-dc-tpl="17" style="flex-shrink: 0; font-weight: 300; font-size: clamp(27px, 4.4vw, 46px); line-height: 1.05; letter-spacing: -0.022em; margin: 0px; text-wrap: balance; max-width: 18ch;"><span class="sc-interp">Which house are you staying in?</span></h1>
+
+        
+
+        <div data-dc-tpl="20" style="flex-shrink: 0; display: flex; flex-direction: column; gap: 10px; width: 100%; max-width: 540px;">
+          
+            <button data-dc-tpl="22" class="scp1" style="display: flex; align-items: center; gap: 12px; width: 100%; text-align: left; font-family: &quot;MomoTrust Sans&quot;, sans-serif; font-weight: 300; font-size: clamp(16px, 2vw, 19px); color: rgb(243, 239, 231); background: rgba(243, 239, 231, 0.04); border: 1px solid rgba(243, 239, 231, 0.16); padding: 16px 20px; cursor: pointer; transition: border-color 0.22s, background 0.22s;">
+              
+              <span data-dc-tpl="26"><span class="sc-interp">The Weekend House Brighton</span></span>
+            </button>
+          
+            <button data-dc-tpl="22" class="scp1" style="display: flex; align-items: center; gap: 12px; width: 100%; text-align: left; font-family: &quot;MomoTrust Sans&quot;, sans-serif; font-weight: 300; font-size: clamp(16px, 2vw, 19px); color: rgb(243, 239, 231); background: rgba(243, 239, 231, 0.04); border: 1px solid rgba(243, 239, 231, 0.16); padding: 16px 20px; cursor: pointer; transition: border-color 0.22s, background 0.22s;">
+              
+              <span data-dc-tpl="26"><span class="sc-interp">The Old Post Office, Weymouth</span></span>
+            </button>
+          
+        </div>
+
+        
+
+        <div data-dc-tpl="29" style="flex-shrink: 0; margin-top: auto; display: flex; align-items: center; gap: 22px; padding-top: 14px;">
+          
+          
+        </div>
+      </div>
+    
+
+    
+    
+
+    
+    
+
+    
+    
+
+    
+    
+
+    
+    
+
+    
+    
+  </main></div></div></div>
+<script>
+(function(){var p=document.getElementById('dc-prerender');if(!p)return;
+var done=function(){var r=document.getElementById('dc-root');if(r&&r.children.length){p.remove();return true}};
+if(done())return;var mo=new MutationObserver(function(){if(done())mo.disconnect()});
+mo.observe(document.documentElement,{childList:true,subtree:true});})();
+</script>
+<!--/prerender-->
 <x-dc>
 <helmet>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
-@font-face{font-family:'MomoTrust Sans';src:url('assets/fonts/MomoTrustSans-ExtraLight.ttf') format('truetype');font-weight:200;font-style:normal;font-display:swap;}
-@font-face{font-family:'MomoTrust Sans';src:url('assets/fonts/MomoTrustSans-Light.ttf') format('truetype');font-weight:300;font-style:normal;font-display:swap;}
-@font-face{font-family:'MomoTrust Sans';src:url('assets/fonts/MomoTrustSans-Regular.ttf') format('truetype');font-weight:400;font-style:normal;font-display:swap;}
-@font-face{font-family:'MomoTrust Sans';src:url('assets/fonts/MomoTrustSans-Medium.ttf') format('truetype');font-weight:500;font-style:normal;font-display:swap;}
-@font-face{font-family:'MomoTrust Sans';src:url('assets/fonts/MomoTrustSans-SemiBold.ttf') format('truetype');font-weight:600;font-style:normal;font-display:swap;}
+@font-face{font-family:'MomoTrust Sans';src:url('assets/fonts/woff2/MomoTrustSans-ExtraLight.woff2') format('woff2'), url('assets/fonts/MomoTrustSans-ExtraLight.ttf') format('truetype');font-weight:200;font-style:normal;font-display:swap;}
+@font-face{font-family:'MomoTrust Sans';src:url('assets/fonts/woff2/MomoTrustSans-Light.woff2') format('woff2'), url('assets/fonts/MomoTrustSans-Light.ttf') format('truetype');font-weight:300;font-style:normal;font-display:swap;}
+@font-face{font-family:'MomoTrust Sans';src:url('assets/fonts/woff2/MomoTrustSans-Regular.woff2') format('woff2'), url('assets/fonts/MomoTrustSans-Regular.ttf') format('truetype');font-weight:400;font-style:normal;font-display:swap;}
+@font-face{font-family:'MomoTrust Sans';src:url('assets/fonts/woff2/MomoTrustSans-Medium.woff2') format('woff2'), url('assets/fonts/MomoTrustSans-Medium.ttf') format('truetype');font-weight:500;font-style:normal;font-display:swap;}
+@font-face{font-family:'MomoTrust Sans';src:url('assets/fonts/woff2/MomoTrustSans-SemiBold.woff2') format('woff2'), url('assets/fonts/MomoTrustSans-SemiBold.ttf') format('truetype');font-weight:600;font-style:normal;font-display:swap;}
   html,body { margin:0; background:#14110D; height:100%; -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility; }
   ::selection { background:#BB6240; color:#F3EFE7; }
   *{ box-sizing:border-box; }
@@ -115,6 +259,28 @@
       </div>
     </sc-if>
 
+    <!-- email the itinerary -->
+    <sc-if value="{{ showEmailForm }}" hint-placeholder-val="{{ false }}">
+      <div style="flex-shrink:0;background:rgba(243,239,231,0.04);border:1px solid rgba(243,239,231,0.12);padding:18px 20px;margin-bottom:10px;display:flex;flex-direction:column;gap:14px;">
+        <p style="margin:0;font-weight:300;font-size:15.5px;line-height:1.5;color:rgba(243,239,231,0.92);max-width:54ch;">Want this weekend in your inbox? I'll email the plan to you, with the booking notes, so it's to hand when you need it.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:10px;">
+          <input type="email" value="{{ email }}" onInput="{{ onEmail }}" onKeyDown="{{ onEmailKey }}" placeholder="Your email address" aria-label="Your email address" autocomplete="email" style="flex:1;min-width:220px;background:rgba(243,239,231,0.06);border:1px solid rgba(243,239,231,0.22);color:#F3EFE7;font-family:'MomoTrust Sans',sans-serif;font-weight:300;font-size:16px;padding:13px 16px;outline:none;">
+          <button onClick="{{ submitEmail }}" disabled="{{ emailSending }}" style="flex-shrink:0;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.14em;text-transform:uppercase;color:#F3EFE7;background:#BB6240;border:none;padding:0 22px;min-height:46px;cursor:pointer;transition:background .25s;" style-hover="background:#9E4E2E;">Email it to me</button>
+        </div>
+        <sc-if value="{{ hasEmailError }}" hint-placeholder-val="{{ false }}">
+          <p style="margin:0;font-size:14px;color:#E59877;">{{ emailError }}</p>
+        </sc-if>
+        <label style="display:flex;align-items:flex-start;gap:10px;cursor:pointer;font-weight:300;font-size:14px;line-height:1.45;color:rgba(243,239,231,0.75);">
+          <input type="checkbox" checked="{{ optIn }}" onChange="{{ toggleOptIn }}" style="margin-top:3px;accent-color:#BB6240;">
+          <span>Also send me the occasional note about new dates and houses. No more than once a month.</span>
+        </label>
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;">
+          <p style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.04em;color:rgba(243,239,231,0.38);line-height:1.5;max-width:46ch;">We use your address to send this plan, and news only if you tick the box. Unsubscribe any time.</p>
+          <button onClick="{{ dismissEmail }}" style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:rgba(243,239,231,0.5);background:none;border:none;padding:6px 0;cursor:pointer;" style-hover="color:rgba(243,239,231,0.85);">No thanks</button>
+        </div>
+      </div>
+    </sc-if>
+
     <!-- whatsapp handoff -->
     <sc-if value="{{ showPrompt }}" hint-placeholder-val="{{ false }}">
       <div style="flex-shrink:0;background:rgba(243,239,231,0.04);border:1px solid rgba(243,239,231,0.12);padding:18px 20px;margin-bottom:10px;display:flex;flex-direction:column;gap:14px;">
@@ -151,6 +317,7 @@
 // The concierge's brief and rules live on the server (Base44 app "The Weekend House Manager",
 // backend function twhConcierge), which plans with live web search.
 const CONCIERGE_URL = "https://twh.base44.app/functions/twhConcierge";
+const CONCIERGE_EMAIL_URL = "https://twh.base44.app/functions/twhConciergeEmail";
 const GREETINGS = {
   brighton: "Welcome to The Weekend House Brighton. I can help you make the most of the weekend: the walks, the tables, the things actually worth your time. What do you feel like?",
   weymouth: "Welcome to The Old Post Office. The harbour is just down the steps, and I can help you make the most of the weekend: the walks, the tables, the things actually worth your time. What do you feel like?",
@@ -213,6 +380,11 @@ class Component extends DCLogic {
       offers: true,
       captureError: '',
       phase: 'quiz',          // quiz | chat
+      planId: null,
+      emailState: 'hidden',   // hidden | form | sending | done | dismissed
+      email: '',
+      optIn: false,
+      emailError: '',
       step: houseFromUrl() ? 1 : 0,
       answers: houseFromUrl() ? { house: houseFromUrl() } : {},
     };
@@ -258,6 +430,7 @@ class Component extends DCLogic {
       if (!res.ok) throw new Error('planner ' + res.status);
       const data = await res.json();
       const reply = data && data.reply;
+      if (data && data.plan_id) this.setState(s => (s.emailState === 'hidden' ? { planId: data.plan_id, emailState: 'form' } : { planId: s.emailState === 'done' ? s.planId : data.plan_id }));
       const clean = (reply || '').trim() || "Tell me a little more about the kind of weekend you're after.";
       const looksLikePlan = /\b(friday|saturday|sunday)\b/i.test(clean) || clean.length > 220;
       this.setState(s => {
@@ -323,6 +496,29 @@ class Component extends DCLogic {
     return [subj + ' ' + pace + pullStr + '.', whoStr, satStr, foodStr].filter(Boolean).join(' ');
   }
 
+  async submitEmail() {
+    const email = (this.state.email || '').trim();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) {
+      this.setState({ emailError: 'Pop in an email address I can send it to.' });
+      return;
+    }
+    this.setState({ emailState: 'sending', emailError: '' });
+    try {
+      const res = await fetch(CONCIERGE_EMAIL_URL, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ plan_id: this.state.planId, email: email, opt_in: this.state.optIn }),
+      });
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok) throw new Error((data && data.error) || 'failed');
+      const note = "Done. Your weekend is on its way to " + email + ", from hello@theweekendhouse.co.uk."
+        + (this.state.optIn ? " And I'll only be in touch when something's genuinely worth it." : "");
+      this.setState(s => ({ emailState: 'done', display: s.display.concat([{ role: 'assistant', text: note }]) }));
+    } catch (e) {
+      this.setState({ emailState: 'form', emailError: (e && e.message && e.message !== 'failed') ? e.message : "That didn't go through. Try again in a moment." });
+    }
+  }
+
   submitNumber() {
     const raw = (this.state.mobile || '').trim();
     const digits = raw.replace(/[^0-9]/g, '');
@@ -381,7 +577,18 @@ class Component extends DCLogic {
       notStarted: !this.state.started,
       input: this.state.input,
       logRef: this._logRef,
-      showPrompt: this.state.capture === 'prompt' && !!HOUSE_WHATSAPP,
+      showPrompt: this.state.capture === 'prompt' && !!HOUSE_WHATSAPP && this.state.emailState !== 'form',
+      showEmailForm: this.state.emailState === 'form' || this.state.emailState === 'sending',
+      emailSending: this.state.emailState === 'sending',
+      email: this.state.email,
+      optIn: this.state.optIn,
+      emailError: this.state.emailError,
+      hasEmailError: !!this.state.emailError,
+      onEmail: (e) => this.setState({ email: e.target.value, emailError: '' }),
+      onEmailKey: (e) => { if (e.key === 'Enter') { e.preventDefault(); this.submitEmail(); } },
+      submitEmail: () => this.submitEmail(),
+      toggleOptIn: () => this.setState(st => ({ optIn: !st.optIn })),
+      dismissEmail: () => this.setState({ emailState: 'dismissed' }),
       showForm: this.state.capture === 'form',
       waLink: (function () {
         const brief = self.state.answers && self.state.answers.pace ? self.buildBrief(self.state.answers) : '';
