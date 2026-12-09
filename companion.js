@@ -9,7 +9,7 @@
   if (/\/concierge(\.html)?$/.test(location.pathname)) return;
 
   var ENDPOINT = 'https://twh.base44.app/functions/twhCompanion';
-  // Weymouth books through the calendar on /weymouth#book; Brighton buttons email a register-interest note.
+  // Weymouth books through the calendar on /weymouth#book-direct; Brighton buttons email a register-interest note.
   var KEY = 'twh-companion-v1';
 
   var path = location.pathname.replace(/\.html$/, '');
