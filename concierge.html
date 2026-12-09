@@ -157,7 +157,7 @@
   </main></div></div></div>
 <script>
 (function(){var p=document.getElementById('dc-prerender');if(!p)return;
-var done=function(){var r=document.getElementById('dc-root');if(r&&r.children.length){p.remove();return true}};
+var done=function(){var r=document.getElementById('dc-root');if(r&&r.children.length){var w=p.querySelector('#book-direct'),box=r.querySelector('#book');if(w&&box){var fb=box.querySelector('[data-booking-fallback]');if(fb)fb.remove();var sc=w.nextElementSibling;if(sc&&sc.tagName!=='SCRIPT')sc=null;box.appendChild(w);if(sc)box.appendChild(sc);if(location.hash==='#book-direct')setTimeout(function(){box.scrollIntoView({behavior:"smooth",block:"start"})},400)}p.remove();return true}};
 if(done())return;var mo=new MutationObserver(function(){if(done())mo.disconnect()});
 mo.observe(document.documentElement,{childList:true,subtree:true});})();
 </script>
@@ -364,7 +364,7 @@ const QUIZ = [
 // The house's WhatsApp Business number, in full international format, digits only
 // (no +, spaces or zeros at the front). UK example: 44 7700 900123 -> "447700900123".
 // >>> Add the real house number here to show the WhatsApp button. <<<
-const HOUSE_WHATSAPP = "";  // empty hides the WhatsApp button until a real number is set
+const HOUSE_WHATSAPP = "447967078317";  // empty hides the WhatsApp button until a real number is set
 
 class Component extends DCLogic {
   constructor(props) {
