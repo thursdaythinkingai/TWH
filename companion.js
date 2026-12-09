@@ -18,7 +18,7 @@
   var onWeymouth = /weymouth|old-post-office/i.test(path);
   var onBrighton = /brighton/i.test(path);
   var GREETING = onWeymouth
-    ? 'Hello. Ask me anything about The Old Post Office: the rooms, the loft, getting there, or your dates.'
+    ? 'Hello. Ask me anything about The Old Post Office: the rooms, the loft, bringing your dog, getting there, or your dates.'
     : onBrighton
     ? 'Hello. Ask me anything about The Weekend House Brighton: the house, the area, getting there, or your dates.'
     : 'Hello. I can help you choose between our houses in Brighton and Weymouth, answer questions, or take a booking enquiry.';
@@ -106,9 +106,9 @@
     panel.appendChild(head); panel.appendChild(log); panel.appendChild(chips); panel.appendChild(note); panel.appendChild(form);
     document.body.appendChild(btn); document.body.appendChild(panel);
 
-    var CHIPS = onWeymouth ? ['What are the rooms like?', 'How far is the beach?', 'Check dates for a weekend']
+    var CHIPS = onWeymouth ? ['Can I bring my dog?', 'How far is the beach?', 'Check dates for a weekend']
       : onBrighton ? ['What is the house like?', 'How do I get there?', 'Check dates for a weekend']
-      : ['Which house suits us?', 'How does the concierge work?', 'Check dates for a weekend'];
+      : ['Which house suits us?', 'Which house takes dogs?', 'Check dates for a weekend'];
 
     function render() {
       log.innerHTML = '';

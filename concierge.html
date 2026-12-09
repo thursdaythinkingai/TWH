@@ -343,6 +343,7 @@ const QUIZ = [
     { v: 'walks', t: 'Walks and nature' },
     { v: 'culture', t: 'Galleries and culture' },
     { v: 'nightlife', t: 'Nightlife' },
+    { v: 'dog', t: 'Days out with the dog', only: 'weymouth' },
   ] },
   { id: 'who', label: "Who's staying", q: "Who's the weekend for?", multi: false, options: [
     { v: 'couple', t: 'The two of us' },
@@ -485,7 +486,7 @@ class Component extends DCLogic {
     const we = solo ? 'I' : 'we';
     const wed = we + "'d";
     const pace = { slow: 'after a slow one, nothing too busy', mix: 'after a weekend out and about', big: 'after a weekend with real energy' }[a.pace] || 'still deciding the pace';
-    const pullMap = { sea: 'the sea', food: 'eating and drinking well', walks: 'long walks and a bit of nature', culture: 'the galleries and some culture', nightlife: 'proper nightlife' };
+    const pullMap = { sea: 'the sea', food: 'eating and drinking well', walks: 'long walks and a bit of nature', culture: 'the galleries and some culture', nightlife: 'proper nightlife', dog: 'days out with the dog' };
     const pulls = (a.pull || []).map(p => pullMap[p]);
     let pullStr = '';
     if (pulls.length === 1) pullStr = ', drawn mostly to ' + pulls[0];

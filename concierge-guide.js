@@ -119,8 +119,8 @@ const WEYMOUTH = {
       id: "coffee",
       label: "Coffee & breakfast",
       places: [
-        { name: "Custom House Café", area: "The harbour", why: "Breakfast with a harbour view.", booking: "Walk-in. Go early at weekends." },
-        { name: "Top Cat Café", area: "The seafront", why: "Good coffee and cake after a beach walk.", booking: "Walk-in." },
+        { name: "Custom House Café", area: "The harbour", why: "Breakfast with a harbour view, and dogs are welcome.", booking: "Walk-in. Go early at weekends." },
+        { name: "Top Cat Café", area: "The seafront", why: "Good coffee and cake after a beach walk, with a dog-friendly welcome.", booking: "Walk-in." },
         { name: "Suttons Coffee Shop", area: "Town centre", why: "Family-run and properly local; opens early for a full breakfast.", booking: "Walk-in; gets busy quickly." }
       ]
     },
@@ -129,10 +129,10 @@ const WEYMOUTH = {
       label: "Walks & the coast",
       places: [
         { name: "Nothe Fort and Nothe Gardens", area: "The headland, ten minutes from the house", why: "A Victorian sea fort with views to Portland; the wooded gardens around it are free.", booking: "Gardens free. Check the fort's own site for opening days, especially in winter." },
-        { name: "The Rodwell Trail to Sandsfoot Castle", area: "Starts near the harbour", why: "A level old railway line to a ruined Tudor castle above the water. The best free walk in town.", booking: "No booking." },
+        { name: "The Rodwell Trail to Sandsfoot Castle", area: "Starts near the harbour", why: "A level old railway line to a ruined Tudor castle above the water. The best free walk in town, and good for a dog on a lead.", booking: "No booking." },
         { name: "Portland Bill", area: "Isle of Portland, about 20 minutes' drive", why: "Lighthouse, limestone ledges and big sea. An hour here changes the weekend.", booking: "No booking; pay-and-display parking." },
         { name: "Chesil Beach and the Fleet", area: "Towards Portland", why: "Eighteen miles of shingle and a quiet lagoon behind it; walk the edge of the Fleet.", booking: "No booking." },
-        { name: "Durdle Door and Lulworth Cove", area: "About 25 minutes' drive east", why: "The famous arch, best early or at golden hour, walked over from Lulworth.", booking: "Go early to beat the car parks. Check the beach rules before you go." },
+        { name: "Durdle Door and Lulworth Cove", area: "About 25 minutes' drive east", why: "The famous arch, best early or at golden hour, walked over from Lulworth.", booking: "Go early to beat the car parks. Check the dog rules on the beaches before you go." },
         { name: "RSPB Radipole Lake", area: "Town centre, by the station", why: "A quiet reedbed reserve in the middle of town, good for an hour's slow walk.", booking: "Free; check the RSPB site for path and visitor centre times." }
       ]
     },
