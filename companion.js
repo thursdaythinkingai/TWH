@@ -32,12 +32,17 @@
   }
 
   var css = '' +
-    '.twhc-btn{position:fixed;right:clamp(14px,2.4vw,28px);bottom:clamp(14px,2.4vw,28px);z-index:2147483000;display:flex;align-items:center;gap:10px;' +
-    'background:#14110D;color:#F3EFE7;border:1px solid rgba(243,239,231,0.28);padding:13px 18px 13px 16px;cursor:pointer;' +
-    "font:500 11px/1 'IBM Plex Mono',ui-monospace,monospace;letter-spacing:0.16em;text-transform:uppercase;box-shadow:0 10px 30px rgba(0,0,0,0.28);transition:background .25s}" +
-    '.twhc-btn:hover{background:#2a241c}.twhc-btn:focus-visible{outline:2px solid #BB6240;outline-offset:3px}' +
-    '.twhc-dot{width:7px;height:7px;border-radius:50%;background:#BB6240;flex-shrink:0}' +
-    '.twhc-panel{position:fixed;right:clamp(14px,2.4vw,28px);bottom:clamp(14px,2.4vw,28px);z-index:2147483001;width:min(400px,calc(100vw - 28px));height:min(600px,calc(100vh - 110px));' +
+    '.twhc-btn{position:fixed;right:clamp(14px,2.4vw,28px);bottom:clamp(14px,2.4vw,28px);z-index:650;display:flex;align-items:center;gap:12px;' +
+    'background:#FFFFFF;color:#14110D;border:0;border-radius:999px;padding:10px 20px 10px 12px;cursor:pointer;' +
+    "font:500 11.5px/1 'IBM Plex Mono',ui-monospace,monospace;letter-spacing:0.14em;text-transform:uppercase;box-shadow:0 12px 34px rgba(0,0,0,0.32),0 0 0 1px rgba(20,17,13,0.06);transition:transform .2s,box-shadow .2s}" +
+    '.twhc-btn:hover{transform:translateY(-2px);box-shadow:0 16px 40px rgba(0,0,0,0.36),0 0 0 1px rgba(20,17,13,0.06)}.twhc-btn:focus-visible{outline:2px solid #BB6240;outline-offset:3px}' +
+    '.twhc-logo{display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;background:#F3EFE7;flex-shrink:0}' +
+    '.twhc-logo img{width:32px;height:auto;display:block}' +
+    '.twhc-dot{width:8px;height:8px;border-radius:50%;background:#BB6240;flex-shrink:0;margin-left:-2px}' +
+    '@media (prefers-reduced-motion:no-preference){.twhc-dot{animation:twhcPulse 2.4s ease-in-out infinite}}' +
+    '@keyframes twhcPulse{0%,100%{box-shadow:0 0 0 0 rgba(187,98,64,0.55)}50%{box-shadow:0 0 0 6px rgba(187,98,64,0)}}' +
+    '@media (max-width:520px){.twhc-btn{padding:8px 16px 8px 8px;gap:10px;font-size:10.5px}.twhc-logo{width:38px;height:38px}.twhc-logo img{width:28px}}' +
+    '.twhc-panel{position:fixed;right:clamp(14px,2.4vw,28px);bottom:clamp(14px,2.4vw,28px);z-index:651;width:min(400px,calc(100vw - 28px));height:min(600px,calc(100vh - 110px));' +
     "display:none;flex-direction:column;background:#F3EFE7;color:#14110D;box-shadow:0 24px 60px rgba(0,0,0,0.35);font-family:'MomoTrust Sans',system-ui,sans-serif}" +
     '.twhc-panel.is-open{display:flex}' +
     '.twhc-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 18px;background:#14110D;color:#F3EFE7}' +
@@ -74,8 +79,12 @@
     btn.type = 'button';
     btn.setAttribute('aria-haspopup', 'dialog');
     btn.setAttribute('aria-expanded', 'false');
-    btn.appendChild(el('span', 'twhc-dot'));
+    var logo = el('span', 'twhc-logo');
+    var img = el('img'); img.src = '/assets/icons/twh-mark-blue.svg'; img.alt = ''; img.width = 32; img.height = 14;
+    logo.appendChild(img);
+    btn.appendChild(logo);
     btn.appendChild(el('span', null, 'Ask about the houses'));
+    btn.appendChild(el('span', 'twhc-dot'));
 
     var panel = el('div', 'twhc-panel');
     panel.setAttribute('role', 'dialog');

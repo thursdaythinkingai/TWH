@@ -23,13 +23,13 @@
 </helmet>
 
 <nav style="{{ navStyle }}" aria-label="Main navigation">
-  <a href="./" aria-label="The Weekend House — home" style="display:flex;align-items:center;text-decoration:none;flex-shrink:0;">
+  <a href="./" aria-label="The Weekend House, home" style="display:flex;align-items:center;text-decoration:none;flex-shrink:0;">
     <img src="assets/logo-white-text.svg" alt="The Weekend House" style="{{ logoStyle }}">
   </a>
 
   <sc-if value="{{ desktop }}" hint-placeholder-val="{{ true }}">
     <ul style="position:absolute;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:38px;list-style:none;margin:0;padding:0;">
-      <li><a href="./#collection" style="{{ linkCollection }}">The Collection</a></li>
+      <li><a href="./#collection" style="{{ linkCollection }}">The Houses</a></li>
       <li><a href="shop" style="{{ linkShop }}">The Shop</a></li>
       <li><a href="journal" style="{{ linkJournal }}">The Journal</a></li>
       <li><a href="our-story" style="{{ linkStory }}">Our Story</a></li>
@@ -52,7 +52,7 @@
       <button onClick="{{ closeDrawer }}" aria-label="Close menu" style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:0.16em;text-transform:uppercase;color:rgba(243,239,231,0.7);background:none;border:none;cursor:pointer;">Close</button>
     </div>
     <div style="flex:1;display:flex;flex-direction:column;justify-content:center;gap:6px;">
-      <a href="./#collection" onClick="{{ closeDrawer }}" style="font-family:'MomoTrust Sans',sans-serif;font-weight:300;font-size:38px;color:#F3EFE7;text-decoration:none;letter-spacing:-0.01em;padding:10px 0;">The Collection</a>
+      <a href="./#collection" onClick="{{ closeDrawer }}" style="font-family:'MomoTrust Sans',sans-serif;font-weight:300;font-size:38px;color:#F3EFE7;text-decoration:none;letter-spacing:-0.01em;padding:10px 0;">The Houses</a>
       <a href="shop" onClick="{{ closeDrawer }}" style="font-family:'MomoTrust Sans',sans-serif;font-weight:300;font-size:38px;color:#F3EFE7;text-decoration:none;letter-spacing:-0.01em;padding:10px 0;">The Shop</a>
       <a href="journal" onClick="{{ closeDrawer }}" style="font-family:'MomoTrust Sans',sans-serif;font-weight:300;font-size:38px;color:#F3EFE7;text-decoration:none;letter-spacing:-0.01em;padding:10px 0;">The Journal</a>
       <a href="our-story" onClick="{{ closeDrawer }}" style="font-family:'MomoTrust Sans',sans-serif;font-weight:300;font-size:38px;color:#F3EFE7;text-decoration:none;letter-spacing:-0.01em;padding:10px 0;">Our Story</a>
