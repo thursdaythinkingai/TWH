@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<style data-static>.twh-static-menu{display:none;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:8px}.twh-static-menu span{width:24px;height:1.5px;background:#F3EFE7;display:block}@media (max-width:879px){#dc-prerender nav[aria-label='Main navigation']>ul,#dc-prerender nav[aria-label='Main navigation']>a[href*='book.']{display:none!important}#dc-prerender .twh-static-menu{display:flex}}@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:400;font-display:swap;src:url('/assets/fonts/woff2/ibm-plex-mono-400.woff2') format('woff2')}@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:500;font-display:swap;src:url('/assets/fonts/woff2/ibm-plex-mono-500.woff2') format('woff2')}</style>
+<style data-static>.twh-static-menu{display:none;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:8px}.twh-static-menu span{width:24px;height:1.5px;background:#F3EFE7;display:block}@media (max-width:879px){#dc-prerender nav[aria-label='Main navigation']>ul,#dc-prerender nav[aria-label='Main navigation']>a[href='book']{display:none!important}#dc-prerender .twh-static-menu{display:flex}}@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:400;font-display:swap;src:url('/assets/fonts/woff2/ibm-plex-mono-400.woff2') format('woff2')}@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:500;font-display:swap;src:url('/assets/fonts/woff2/ibm-plex-mono-500.woff2') format('woff2')}</style>
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/woff2/ibm-plex-mono-400.woff2" crossorigin>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -343,7 +343,6 @@ const QUIZ = [
     { v: 'walks', t: 'Walks and nature' },
     { v: 'culture', t: 'Galleries and culture' },
     { v: 'nightlife', t: 'Nightlife' },
-    { v: 'dog', t: 'Days out with the dog', only: 'weymouth' },
   ] },
   { id: 'who', label: "Who's staying", q: "Who's the weekend for?", multi: false, options: [
     { v: 'couple', t: 'The two of us' },
@@ -486,7 +485,7 @@ class Component extends DCLogic {
     const we = solo ? 'I' : 'we';
     const wed = we + "'d";
     const pace = { slow: 'after a slow one, nothing too busy', mix: 'after a weekend out and about', big: 'after a weekend with real energy' }[a.pace] || 'still deciding the pace';
-    const pullMap = { sea: 'the sea', food: 'eating and drinking well', walks: 'long walks and a bit of nature', culture: 'the galleries and some culture', nightlife: 'proper nightlife', dog: 'days out with the dog' };
+    const pullMap = { sea: 'the sea', food: 'eating and drinking well', walks: 'long walks and a bit of nature', culture: 'the galleries and some culture', nightlife: 'proper nightlife' };
     const pulls = (a.pull || []).map(p => pullMap[p]);
     let pullStr = '';
     if (pulls.length === 1) pullStr = ', drawn mostly to ' + pulls[0];
