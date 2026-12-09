@@ -1,6 +1,6 @@
 /* The Weekend House Companion: a small "ask us" chat on every page (except the
    Concierge, which has its own). It answers questions about the houses, helps a
-   visitor choose, and takes booking enquiries while online booking is not live.
+   visitor choose, and takes enquiries.
    The thinking happens in the Base44 function twhCompanion; this file is only the
    window. Plain JavaScript, no dependencies. */
 (function () {
@@ -9,9 +9,7 @@
   if (/\/concierge(\.html)?$/.test(location.pathname)) return;
 
   var ENDPOINT = 'https://twh.base44.app/functions/twhCompanion';
-  // Booking settings live in site-config.js. While booking is not live, booking buttons open the Companion.
-  var CFG = window.TWH_CONFIG || {};
-  var BOOKING_LIVE = !!CFG.bookingLive;
+  // Weymouth books through the calendar on /weymouth#book; Brighton buttons email a register-interest note.
   var KEY = 'twh-companion-v1';
 
   var path = location.pathname.replace(/\.html$/, '');
@@ -161,15 +159,6 @@
     panel.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
     form.addEventListener('submit', function (e) { e.preventDefault(); var v = input.value; input.value = ''; ask(v); });
 
-    if (!BOOKING_LIVE) {
-      document.addEventListener('click', function (e) {
-        var a = e.target && e.target.closest && e.target.closest('a[href="book"],a[href="/book"],a[href$="/book"],a[href*="book.theweekendhouse.co.uk"]');
-        if (!a) return;
-        e.preventDefault();
-        var house = onWeymouth ? ' at The Old Post Office' : onBrighton ? ' at The Weekend House Brighton' : '';
-        open(state.messages.length ? null : "I'd like to check dates for a weekend" + house + '.');
-      }, true);
-    }
     window.twhCompanionOpen = open;
   }
 
